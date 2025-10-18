@@ -1,0 +1,11 @@
+{
+  "name": "devops-ci-demo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node ./node_modules/jest/bin/jest.js --runInBand"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
